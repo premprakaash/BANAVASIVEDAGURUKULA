@@ -39,10 +39,9 @@ const en = {
     heroAdmission: 'Admission {year} open',
     heroStory: 'Our story',
     recogEyebrow: 'RECOGNITION',
-    recogText: 'A recognised gurukula functioning under the guidance of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, Ujjain (Maharshi Sandipani National Board for Vedic and Sanskrit Education) and the Kanchi Kamakoti Peetham, Kanchi — following nationally approved standards of Vedic education.',
+    recogText: 'A recognised gurukula functioning under the guidance of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, Ujjain (Maharshi Sandipani National Board for Vedic and Sanskrit Education).',
     recogBodies: [
       { name: 'Maharshi Sandipani Rashtriya Veda Vidya Pratishthan', place: 'Ujjain' },
-      { name: 'Kanchi Kamakoti Peetham', place: 'Kanchi' },
     ],
     stats: {
       founded: 'Year founded',
@@ -340,10 +339,9 @@ const kn = {
     heroAdmission: 'ಪ್ರವೇಶ {year} ಆರಂಭ',
     heroStory: 'ನಮ್ಮ ಕಥೆ',
     recogEyebrow: 'ಮಾನ್ಯತೆ',
-    recogText: 'ಉಜ್ಜಯಿನಿಯ ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ (ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ಮತ್ತು ಸಂಸ್ಕೃತ ಶಿಕ್ಷಣ ಮಂಡಳಿ) ಹಾಗೂ ಕಾಂಚಿ ಕಾಮಕೋಟಿ ಪೀಠದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ಮಾನ್ಯತೆ ಪಡೆದ ಗುರುಕುಲ — ರಾಷ್ಟ್ರೀಯವಾಗಿ ಅನುಮೋದಿತ ವೈದಿಕ ಶಿಕ್ಷಣ ಮಾನದಂಡಗಳನ್ನು ಅನುಸರಿಸುತ್ತದೆ.',
+    recogText: 'ಉಜ್ಜಯಿನಿಯ ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ (ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ಮತ್ತು ಸಂಸ್ಕೃತ ಶಿಕ್ಷಣ ಮಂಡಳಿ)ದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ಮಾನ್ಯತೆ ಪಡೆದ ಗುರುಕುಲ.',
     recogBodies: [
       { name: 'ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ', place: 'ಉಜ್ಜಯಿನಿ' },
-      { name: 'ಕಾಂಚಿ ಕಾಮಕೋಟಿ ಪೀಠ', place: 'ಕಾಂಚಿ' },
     ],
     stats: {
       founded: 'ಸ್ಥಾಪನಾ ವರ್ಷ',
