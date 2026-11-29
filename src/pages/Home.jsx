@@ -99,11 +99,11 @@ export default function Home() {
           </div>
           <div className="split__media">
             <img
-              className="photo-deity"
-              src={images.deity}
-              alt="Shri Uma Madhukeshwara Devaru (decorated), Banavasi"
-              width="439"
-              height="653"
+              className="photo-welcome"
+              src={images.vidyarthis}
+              alt="Vidyarthis and Acharyas in front of the gurukula building, Banavasi"
+              width="1280"
+              height="961"
             />
           </div>
         </div>
