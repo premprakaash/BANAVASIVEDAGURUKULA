@@ -217,6 +217,10 @@ export default function About() {
       <section className="section section--white">
         <div className="container split">
           <div className="split__text">
+            <figure className="deity-figure">
+              <img src={images.deity} alt={lang === 'kn' ? 'ಶ್ರೀ ಮಧುಕೇಶ್ವರ ದೇವರು' : 'Shri Madhukeshvara Devaru'} width="439" height="653" loading="lazy" />
+              <figcaption>{lang === 'kn' ? 'ಶ್ರೀ ಮಧುಕೇಶ್ವರ ದೇವರು' : 'Shri Madhukeshvara Devaru'}</figcaption>
+            </figure>
             <SectionTitle eyebrow={a.templeEyebrow} title={a.templeTitle} />
             <p className="body-lg">{a.temple1}</p>
             <p className="body-lg">{a.temple2}</p>
