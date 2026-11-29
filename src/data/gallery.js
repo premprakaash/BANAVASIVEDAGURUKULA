@@ -27,6 +27,15 @@ export const galleryCategories = ['all', 'campus', 'classes', 'temple', 'events'
 
 export const galleryItems = [
   {
+    id: 'guru-parampara',
+    type: 'image',
+    file: 'guru-parampara.jpg',
+    width: 989,
+    height: 1280,
+    category: 'campus',
+    caption: { en: 'Our Guru Parampara', kn: 'ನಮ್ಮ ಗುರು ಪರಂಪರೆ' },
+  },
+  {
     id: 'gurukula-building',
     type: 'image',
     file: 'gurukula-building.jpg',
@@ -72,15 +81,6 @@ export const galleryItems = [
     height: 1200,
     category: 'campus',
     caption: { en: 'The gurukula family in the study hall', kn: 'ಅಧ್ಯಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಗುರುಕುಲ ಪರಿವಾರ' },
-  },
-  {
-    id: 'guru-parampara',
-    type: 'image',
-    file: 'guru-parampara.jpg',
-    width: 989,
-    height: 1280,
-    category: 'campus',
-    caption: { en: 'Our Guru Parampara', kn: 'ನಮ್ಮ ಗುರು ಪರಂಪರೆ' },
   },
   {
     id: 'utsava-procession',
