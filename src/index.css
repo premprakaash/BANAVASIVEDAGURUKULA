@@ -527,3 +527,9 @@ html[lang="kn"] .curriculum__name { width: 220px; }
   .hero__text { max-width: 33rem; }
   html[lang="kn"] .hero__title { max-width: 600px; }
 }
+
+/* Deity photo above the temple section (About) */
+.deity-figure { margin: 0 0 28px; max-width: 340px; }
+.deity-figure img { display: block; width: 100%; height: auto; aspect-ratio: 439 / 653; object-fit: cover; border-radius: 14px; box-shadow: 0 10px 30px rgba(12,28,20,0.15); }
+.deity-figure figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
+@media (max-width: 720px) { .deity-figure { margin: 0 auto 24px; max-width: 280px; } }

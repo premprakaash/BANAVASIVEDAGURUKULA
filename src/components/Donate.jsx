@@ -92,7 +92,7 @@ export default function Donate() {
           </dl>
 
           <p className="body pay-help">
-            {fill(d.help, { phone: <a href={site.phoneHref}>{site.phone}</a> })}
+            {fill(d.help, { phone: <a href={whatsappLink(d.receiptMsg)} target="_blank" rel="noreferrer">{site.phone}</a> })}
           </p>
         </div>
 
