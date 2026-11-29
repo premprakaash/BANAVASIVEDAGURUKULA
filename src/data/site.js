@@ -56,6 +56,7 @@ export const images = {
   logo: `${base}images/logo.jpg`,
   temple: `${base}images/temple.jpg`,
   deity: `${base}images/madhukeshwara-deity.jpg`,
+  notice: `${base}images/nityakarma-camp.jpg`,
   vidyarthis: `${base}images/vidyarthis-gurukula.jpg`,
   acharya: `${base}images/acharya.jpg`,
   group: `${base}images/gurukula-group.jpg`,
