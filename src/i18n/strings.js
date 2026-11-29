@@ -80,9 +80,9 @@ const en = {
     dayEyebrow: 'DINACHARYA',
     dayTitle: 'A day at the gurukula',
     day: [
-      { time: 'BRAHMA MUHURTA', title: 'Rise & Sandhya', text: 'Snana, sandhyavandanam and prayers.' },
+      { time: 'BRAHMA MUHURTA', title: 'Rise & Sandhya', text: 'Snana, sandhyavandanam, agnikarya and prayers.' },
       { time: 'MORNING', title: 'Veda Patha', text: 'Recitation with the Acharya.' },
-      { time: 'AFTERNOON', title: 'Sanskrit & Shastra', text: 'Language and meaning of texts.' },
+      { time: 'AFTERNOON', title: 'Sanskrit & Shastra', text: 'Language and meaning of texts, and modern subjects.' },
       { time: 'EVENING', title: 'Yoga, Play & Seva', text: 'Asana, games and shared duties.' },
       { time: 'NIGHT', title: 'Svadhyaya', text: 'Revision of the day, then rest.' },
     ],
@@ -381,9 +381,9 @@ const kn = {
     dayEyebrow: 'ದಿನಚರಿ',
     dayTitle: 'ಗುರುಕುಲದಲ್ಲಿ ಒಂದು ದಿನ',
     day: [
-      { time: 'ಬ್ರಾಹ್ಮೀ ಮುಹೂರ್ತ', title: 'ಏಳುವುದು ಮತ್ತು ಸಂಧ್ಯೆ', text: 'ಸ್ನಾನ, ಸಂಧ್ಯಾವಂದನೆ ಮತ್ತು ಪ್ರಾರ್ಥನೆ.' },
+      { time: 'ಬ್ರಾಹ್ಮೀ ಮುಹೂರ್ತ', title: 'ಏಳುವುದು ಮತ್ತು ಸಂಧ್ಯೆ', text: 'ಸ್ನಾನ, ಸಂಧ್ಯಾವಂದನೆ, ಅಗ್ನಿಕಾರ್ಯ ಮತ್ತು ಪ್ರಾರ್ಥನೆ.' },
       { time: 'ಬೆಳಿಗ್ಗೆ', title: 'ವೇದ ಪಾಠ', text: 'ಆಚಾರ್ಯರೊಂದಿಗೆ ಪಠಣ.' },
-      { time: 'ಮಧ್ಯಾಹ್ನ', title: 'ಸಂಸ್ಕೃತ ಮತ್ತು ಶಾಸ್ತ್ರ', text: 'ಭಾಷೆ ಮತ್ತು ಗ್ರಂಥಗಳ ಅರ್ಥ.' },
+      { time: 'ಮಧ್ಯಾಹ್ನ', title: 'ಸಂಸ್ಕೃತ ಮತ್ತು ಶಾಸ್ತ್ರ', text: 'ಭಾಷೆ, ಗ್ರಂಥಗಳ ಅರ್ಥ ಮತ್ತು ಆಧುನಿಕ ವಿಷಯಗಳು.' },
       { time: 'ಸಂಜೆ', title: 'ಯೋಗ, ಆಟ ಮತ್ತು ಸೇವೆ', text: 'ಆಸನ, ಆಟಗಳು ಮತ್ತು ಹಂಚಿಕೊಂಡ ಕರ್ತವ್ಯಗಳು.' },
       { time: 'ರಾತ್ರಿ', title: 'ಸ್ವಾಧ್ಯಾಯ', text: 'ದಿನದ ಪಾಠಗಳ ಪುನರಾವರ್ತನೆ, ನಂತರ ವಿಶ್ರಾಂತಿ.' },
     ],
