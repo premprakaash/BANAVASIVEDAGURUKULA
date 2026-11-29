@@ -62,7 +62,7 @@ const en = {
     foundations: [
       { title: 'Veda Adhyayana', text: 'Oral learning of the Vedas with correct svara, exactly as handed down for generations.' },
       { title: 'Sanskrit & Shastra', text: 'Grammar, literature and the shastras, so students understand every mantra they chant.' },
-      { title: 'Daily Sadhana', text: 'Sandhyavandanam, prayer and a disciplined routine that shape character.' },
+      { title: 'Daily Sadhana', text: 'Trikala Sandhyavandanam, Agnikarya, prayer and a disciplined routine that shape character.' },
       { title: 'Seva & Simplicity', text: 'Living together, serving the Guru and the community, close to nature.' },
     ],
     heritageEyebrow: 'HERITAGE',
@@ -363,7 +363,7 @@ const kn = {
     foundations: [
       { title: 'ವೇದ ಅಧ್ಯಯನ', text: 'ತಲೆಮಾರುಗಳಿಂದ ಬಂದಂತೆಯೇ, ಸರಿಯಾದ ಸ್ವರದೊಂದಿಗೆ ವೇದಗಳ ಮೌಖಿಕ ಅಧ್ಯಯನ.' },
       { title: 'ಸಂಸ್ಕೃತ ಮತ್ತು ಶಾಸ್ತ್ರ', text: 'ವ್ಯಾಕರಣ, ಸಾಹಿತ್ಯ ಮತ್ತು ಶಾಸ್ತ್ರಗಳು — ಪಠಿಸುವ ಪ್ರತಿಯೊಂದು ಮಂತ್ರದ ಅರ್ಥ ತಿಳಿಯಲು.' },
-      { title: 'ನಿತ್ಯ ಸಾಧನೆ', text: 'ಸಂಧ್ಯಾವಂದನೆ, ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಶಿಸ್ತುಬದ್ಧ ದಿನಚರಿಯಿಂದ ಚಾರಿತ್ರ್ಯ ನಿರ್ಮಾಣ.' },
+      { title: 'ನಿತ್ಯ ಸಾಧನೆ', text: 'ತ್ರಿಕಾಲ ಸಂಧ್ಯಾವಂದನೆ, ಅಗ್ನಿಕಾರ್ಯ, ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಶಿಸ್ತುಬದ್ಧ ದಿನಚರಿಯಿಂದ ಚಾರಿತ್ರ್ಯ ನಿರ್ಮಾಣ.' },
       { title: 'ಸೇವೆ ಮತ್ತು ಸರಳತೆ', text: 'ಒಟ್ಟಾಗಿ ವಾಸಿಸುತ್ತಾ, ಗುರು ಮತ್ತು ಸಮಾಜದ ಸೇವೆ ಮಾಡುತ್ತಾ, ಪ್ರಕೃತಿಯ ಸನಿಹದಲ್ಲಿ ಜೀವನ.' },
     ],
     heritageEyebrow: 'ಪರಂಪರೆ',
