@@ -111,7 +111,7 @@ const en = {
     mottoSource: 'MANUSMRITI 2.6 · OUR GUIDING MOTTO',
     visionEyebrow: 'VISION',
     vision: 'Every mantra preserved, every student a living carrier of the Veda.',
-    visionText: 'To nurture a generation that holds Vedic knowledge with accuracy, understanding and humility.',
+    visionText: 'To nurture a generation that holds Vedic knowledge with accuracy and understanding, while developing a traditional personality.',
     objectivesEyebrow: 'OBJECTIVES OF THE GURUKULA',
     objectives: [
       'Revive the ancient gurukula system of education.',
@@ -412,7 +412,7 @@ const kn = {
     mottoSource: 'ಮನುಸ್ಮೃತಿ 2.6 · ನಮ್ಮ ಧ್ಯೇಯವಾಕ್ಯ',
     visionEyebrow: 'ದೃಷ್ಟಿ',
     vision: 'ಪ್ರತಿಯೊಂದು ಮಂತ್ರದ ಸಂರಕ್ಷಣೆ, ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿ ವೇದದ ಜೀವಂತ ವಾಹಕ.',
-    visionText: 'ನಿಖರತೆ, ತಿಳುವಳಿಕೆ ಮತ್ತು ವಿನಯದೊಂದಿಗೆ ವೇದಜ್ಞಾನವನ್ನು ಉಳಿಸಿ ಬೆಳೆಸುವ ಪೀಳಿಗೆಯನ್ನು ರೂಪಿಸುವುದು.',
+    visionText: 'ನಿಖರತೆ ಮತ್ತು ತಿಳುವಳಿಕೆಯೊಂದಿಗೆ ವೇದಜ್ಞಾನವನ್ನು ಉಳಿಸಿ ಬೆಳೆಸುತ್ತಾ, ಸಾಂಪ್ರದಾಯಿಕ ವ್ಯಕ್ತಿತ್ವವನ್ನು ವಿಕಸಿಸಿಕೊಳ್ಳುವ ಪೀಳಿಗೆಯನ್ನು ರೂಪಿಸುವುದು.',
     objectivesEyebrow: 'ಗುರುಕುಲದ ಉದ್ದೇಶಗಳು',
     objectives: [
       'ಪ್ರಾಚೀನ ಗುರುಕುಲ ಶಿಕ್ಷಣ ಪದ್ಧತಿಯ ಪುನರುಜ್ಜೀವನ.',
