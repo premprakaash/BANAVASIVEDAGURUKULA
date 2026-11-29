@@ -23,7 +23,7 @@ nano .env                                  # set MEDIA_BASE_URL and the R2_* val
 
 docker stop gurukula-web && docker rm gurukula-web   # remove the old container
 docker compose up -d                                 # start the new one
-docker exec gurukula-web wget -qO- http://localhost/config.js   # shows your MEDIA_BASE_URL
+docker exec gurukula-web wget -qO- http://127.0.0.1/config.js   # shows your MEDIA_BASE_URL
 ```
 
 `nginx-proxy` needs no change: the new container has the same name (`gurukula-web`) and is on `proxy-net`.
