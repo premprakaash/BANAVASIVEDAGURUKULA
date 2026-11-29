@@ -513,3 +513,17 @@ html[lang="kn"] .curriculum__name { width: 220px; }
 @media (max-width: 720px) {
   .topbar__links a[href^="mailto:"] { display: none; }
 }
+
+/* Hero: guru–shishya painting. Darker on the left where the text sits, so the painting shows through on the right. */
+.hero__bg { object-position: 62% 30%; }
+.hero__overlay { background: linear-gradient(90deg, rgba(12, 28, 20, 0.86) 0%, rgba(12, 28, 20, 0.7) 40%, rgba(12, 28, 20, 0.35) 75%, rgba(12, 28, 20, 0.2) 100%); }
+@media (max-width: 720px) {
+  .hero__bg { object-position: 50% 25%; }
+  .hero__overlay { background: rgba(12, 28, 20, 0.7); }
+}
+@media (min-width: 721px) {
+  /* keep the text in the left column so it doesn't cover the central figure */
+  .hero__title { max-width: 600px; }
+  .hero__text { max-width: 33rem; }
+  html[lang="kn"] .hero__title { max-width: 600px; }
+}

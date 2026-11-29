@@ -58,4 +58,5 @@ export const images = {
   deity: `${base}images/madhukeshwara-deity.jpg`,
   acharya: `${base}images/acharya.jpg`,
   group: `${base}images/gurukula-group.jpg`,
+  hero: `${base}images/hero-guru-shishya.jpg`,
 };

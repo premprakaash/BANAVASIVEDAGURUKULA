@@ -39,7 +39,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero">
-        <img className="hero__bg" src={images.group} alt="" />
+        <img className="hero__bg" src={images.hero} alt="" fetchpriority="high" />
         <div className="hero__overlay" />
         <div className="container hero__content">
           <p className="hero__motto">{site.motto}</p>
