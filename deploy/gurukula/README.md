@@ -6,6 +6,7 @@ The website container runs from `/opt/gurukula/` on the server, with Docker Comp
 /opt/gurukula/
 ├── docker-compose.yml       ← from this folder
 ├── default.conf.template    ← from this folder
+├── upload-media.sh          ← uploads the gallery to R2 (uses .env)
 └── .env                     ← your settings (edit this)
 ```
 
@@ -15,8 +16,10 @@ The website container runs from `/opt/gurukula/` on the server, with Docker Comp
 cd /opt/gurukula
 curl -fsSLO https://raw.githubusercontent.com/premprakaash/BANAVASIVEDAGURUKULA/main/deploy/gurukula/docker-compose.yml
 curl -fsSLO https://raw.githubusercontent.com/premprakaash/BANAVASIVEDAGURUKULA/main/deploy/gurukula/default.conf.template
+curl -fsSLO https://raw.githubusercontent.com/premprakaash/BANAVASIVEDAGURUKULA/main/deploy/gurukula/upload-media.sh && chmod +x upload-media.sh
 curl -fsSL  https://raw.githubusercontent.com/premprakaash/BANAVASIVEDAGURUKULA/main/deploy/gurukula/.env.example -o .env
-nano .env                                  # set MEDIA_BASE_URL
+chmod 600 .env
+nano .env                                  # set MEDIA_BASE_URL and the R2_* values
 
 docker stop gurukula-web && docker rm gurukula-web   # remove the old container
 docker compose up -d                                 # start the new one
@@ -34,3 +37,12 @@ docker compose up -d      # recreates the container with the new values (a few s
 ```
 
 Check it: `https://banavasivedagurukula.org/config.js` should show the new value.
+
+## Upload the gallery to R2
+
+```bash
+cd /opt/gurukula
+./upload-media.sh
+```
+
+This downloads `media/` from the repo's `main` branch and syncs it to the bucket, using the `R2_*` values in `.env`. Only new or changed files are uploaded. Run it again whenever new photos or videos are merged.
