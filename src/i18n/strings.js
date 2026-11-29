@@ -150,7 +150,7 @@ const en = {
     ],
     curriculumEyebrow: 'VEDIC EDUCATION',
     curriculumTitle: 'Course of study',
-    curriculumText: 'Following the curriculum of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, special emphasis is laid on the Krishna Yajurveda of the Taittiriya Shakha — its Samhita, Brahmana and Aranyaka portions — along with the Upanishads, Bhagavad Gita, Sanskrit, Yoga and Meditation, discipline, ethical conduct and moral values. Traditional chanting methods are taught with strict discipline, together with daily Vedic rituals and practices, with special attention to the physical, mental and spiritual development of every student.',
+    curriculumText: 'Following the curriculum of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, special emphasis is laid on the Krishna Yajurveda of the Taittiriya Shakha — its Samhita, Brahmana and Aranyaka portions — along with the Upanishads, Bhagavad Gita, Sanskrit, Yoga and Meditation, discipline, ethical conduct and moral values. Traditional chanting methods are taught with strict discipline, together with daily Vedic rituals and practices, with special attention to the physical, mental and spiritual development of every student. Students also appear for the Veda examinations conducted by the Om Charitable Trust, Kanchi.',
     courses: [
       { years: '6 years', title: 'Veda Mooladhyayana', text: 'Foundation course in the Krishna Yajurveda.' },
       { years: '3 years', title: 'Higher studies', text: 'Pada Patha, Krama Patha and Shastradhyayana.' },
@@ -451,7 +451,7 @@ const kn = {
     ],
     curriculumEyebrow: 'ವೈದಿಕ ವಿದ್ಯೆ',
     curriculumTitle: 'ಅಧ್ಯಯನ ಕ್ರಮ',
-    curriculumText: 'ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನದ ಪಠ್ಯಕ್ರಮದಂತೆ, ತೈತ್ತಿರೀಯ ಶಾಖೆಯ ಕೃಷ್ಣ ಯಜುರ್ವೇದದ ಸಂಹಿತೆ, ಬ್ರಾಹ್ಮಣ ಮತ್ತು ಆರಣ್ಯಕ ಭಾಗಗಳ ಅಧ್ಯಯನಕ್ಕೆ ವಿಶೇಷ ಒತ್ತು ನೀಡಲಾಗುತ್ತದೆ. ಜೊತೆಗೆ ಉಪನಿಷತ್ತುಗಳು, ಭಗವದ್ಗೀತೆ, ಸಂಸ್ಕೃತ, ಯೋಗ ಮತ್ತು ಧ್ಯಾನ, ಶಿಸ್ತು, ಸದಾಚಾರ ಹಾಗೂ ನೈತಿಕ ಮೌಲ್ಯಗಳನ್ನು ಕಲಿಸಲಾಗುತ್ತದೆ. ಸಾಂಪ್ರದಾಯಿಕ ಪಠಣ ಕ್ರಮವನ್ನು ಕಟ್ಟುನಿಟ್ಟಿನ ಶಿಸ್ತಿನೊಂದಿಗೆ, ದೈನಂದಿನ ವೈದಿಕ ಅನುಷ್ಠಾನಗಳೊಂದಿಗೆ ಕಲಿಸಲಾಗುತ್ತಿದ್ದು, ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿಯ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಬೆಳವಣಿಗೆಗೆ ವಿಶೇಷ ಗಮನ ನೀಡಲಾಗುತ್ತದೆ.',
+    curriculumText: 'ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನದ ಪಠ್ಯಕ್ರಮದಂತೆ, ತೈತ್ತಿರೀಯ ಶಾಖೆಯ ಕೃಷ್ಣ ಯಜುರ್ವೇದದ ಸಂಹಿತೆ, ಬ್ರಾಹ್ಮಣ ಮತ್ತು ಆರಣ್ಯಕ ಭಾಗಗಳ ಅಧ್ಯಯನಕ್ಕೆ ವಿಶೇಷ ಒತ್ತು ನೀಡಲಾಗುತ್ತದೆ. ಜೊತೆಗೆ ಉಪನಿಷತ್ತುಗಳು, ಭಗವದ್ಗೀತೆ, ಸಂಸ್ಕೃತ, ಯೋಗ ಮತ್ತು ಧ್ಯಾನ, ಶಿಸ್ತು, ಸದಾಚಾರ ಹಾಗೂ ನೈತಿಕ ಮೌಲ್ಯಗಳನ್ನು ಕಲಿಸಲಾಗುತ್ತದೆ. ಸಾಂಪ್ರದಾಯಿಕ ಪಠಣ ಕ್ರಮವನ್ನು ಕಟ್ಟುನಿಟ್ಟಿನ ಶಿಸ್ತಿನೊಂದಿಗೆ, ದೈನಂದಿನ ವೈದಿಕ ಅನುಷ್ಠಾನಗಳೊಂದಿಗೆ ಕಲಿಸಲಾಗುತ್ತಿದ್ದು, ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿಯ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಬೆಳವಣಿಗೆಗೆ ವಿಶೇಷ ಗಮನ ನೀಡಲಾಗುತ್ತದೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ಕಾಂಚಿಯ ಓಂ ಚಾರಿಟಬಲ್ ಟ್ರಸ್ಟ್ ನಡೆಸುವ ವೇದ ಪರೀಕ್ಷೆಗಳಿಗೂ ಹಾಜರಾಗುತ್ತಾರೆ.',
     courses: [
       { years: '6 ವರ್ಷ', title: 'ವೇದ ಮೂಲಾಧ್ಯಯನ', text: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದದ ಅಡಿಪಾಯ (ಮೂಲ) ಅಧ್ಯಯನ.' },
       { years: '3 ವರ್ಷ', title: 'ಉನ್ನತ ಅಧ್ಯಯನ', text: 'ಪದಪಾಠ, ಕ್ರಮಪಾಠ ಮತ್ತು ಶಾಸ್ತ್ರಾಧ್ಯಯನ.' },
