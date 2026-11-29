@@ -32,6 +32,17 @@ const en = {
   },
   footer: { pages: 'PAGES', visit: 'VISIT' },
 
+  notice: {
+    eyebrow: 'NOTIFICATION',
+    title: 'Nityakarma and Vedic Studies training camps',
+    text: 'Shri Madhukeshwara Nityakarma and Vedic Studies Centre, Banavasi offers 7-day, 15-day and 30-day training camps in Sandhyavandanam, Agnikarya, Vedic chanting and more.',
+    fees: 'A fee structure applies for this programme. Please contact us for further details.',
+    call: 'Call us',
+    whatsapp: 'WhatsApp',
+    waMsg: 'Namaste! I would like to know the fee structure and details of the Nityakarma and Vedic Studies training camp.',
+    close: 'Close',
+    imageAlt: 'Shri Madhukeshwara Nityakarma and Vedic Studies Centre, Banavasi: 7, 15 and 30-day training camps',
+  },
   home: {
     heroTitle: 'Preserving the Vedas, one student at a time',
     heroText:
@@ -333,6 +344,17 @@ const kn = {
   },
   footer: { pages: 'ಪುಟಗಳು', visit: 'ಭೇಟಿ' },
 
+  notice: {
+    eyebrow: 'ಪ್ರಕಟಣೆ',
+    title: 'ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ತರಬೇತಿ ಶಿಬಿರಗಳು',
+    text: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದಲ್ಲಿ ಸಂಧ್ಯಾವಂದನೆ, ಅಗ್ನಿಕಾರ್ಯ, ವೇದ ಪಠಣ ಮೊದಲಾದವುಗಳ 7 ದಿನ, 15 ದಿನ ಮತ್ತು 30 ದಿನಗಳ ತರಬೇತಿ ಶಿಬಿರಗಳು.',
+    fees: 'ಈ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಶುಲ್ಕ ಇರುತ್ತದೆ. ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗಾಗಿ ದಯವಿಟ್ಟು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.',
+    call: 'ಕರೆ ಮಾಡಿ',
+    whatsapp: 'ವಾಟ್ಸ್ಆ್ಯಪ್',
+    waMsg: 'ನಮಸ್ಕಾರ! ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ತರಬೇತಿ ಶಿಬಿರದ ಶುಲ್ಕ ಮತ್ತು ವಿವರಗಳನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ.',
+    close: 'ಮುಚ್ಚಿ',
+    imageAlt: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರ: 7, 15 ಮತ್ತು 30 ದಿನಗಳ ತರಬೇತಿ ಶಿಬಿರಗಳು',
+  },
   home: {
     heroTitle: 'ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿಯ ಮೂಲಕ ವೇದಗಳ ಸಂರಕ್ಷಣೆ',
     heroText:
