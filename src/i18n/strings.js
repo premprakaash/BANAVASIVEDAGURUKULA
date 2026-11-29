@@ -129,7 +129,7 @@ const en = {
     acharyaStats: [
       { value: 'Taittiriya', label: 'Krishna Yajurveda shakha' },
       { value: 'M.Phil', label: 'Yajurveda Bhashya · Gold medallist' },
-      { value: '4 yrs', label: 'Teaching in Tirupati' },
+      { value: '11 yrs', label: 'Total teaching experience' },
     ],
     qualificationsTitle: 'QUALIFICATIONS',
     qualifications: [
@@ -430,7 +430,7 @@ const kn = {
     acharyaStats: [
       { value: 'ತೈತ್ತಿರೀಯ', label: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದ ಶಾಖೆ' },
       { value: 'ಎಂ.ಫಿಲ್', label: 'ಯಜುರ್ವೇದ ಭಾಷ್ಯ · ಚಿನ್ನದ ಪದಕ' },
-      { value: '4 ವರ್ಷ', label: 'ತಿರುಪತಿಯಲ್ಲಿ ಬೋಧನೆ' },
+      { value: '11 ವರ್ಷ', label: 'ಒಟ್ಟು ಬೋಧನಾ ಅನುಭವ' },
     ],
     qualificationsTitle: 'ವಿದ್ಯಾರ್ಹತೆಗಳು',
     qualifications: [
