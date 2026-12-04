@@ -51,7 +51,7 @@ export const galleryItems = [
     width: 1600,
     height: 1200,
     category: 'classes',
-    caption: { en: 'Vidyarthis with the Acharya in the study hall', kn: 'ಅಧ್ಯಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಆಚಾರ್ಯರೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು' },
+    caption: { en: 'Vedic chanting during the Aradhana of MahaPeriyava', kn: 'ಮಹಾಪೆರಿಯವರ ಆರಾಧನೆಯಲ್ಲಿ ವೇದ ಪಠಣ' },
   },
   {
     id: 'independence-day',
