@@ -98,7 +98,7 @@ export const galleryItems = [
     width: 1280,
     height: 590,
     category: 'events',
-    caption: { en: 'Vidyarthis and Acharyas with the temple chariot', kn: 'ದೇವಾಲಯದ ರಥದೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಆಚಾರ್ಯರು' },
+    caption: { en: 'Vidyarthis and Acharyas on the occasion of the arrival of the new temple chariot', kn: 'ದೇವಾಲಯದ ಹೊಸ ರಥದ ಆಗಮನದ ಸಂದರ್ಭದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಆಚಾರ್ಯರು' },
   },
   {
     id: 'homa-gurukula',
