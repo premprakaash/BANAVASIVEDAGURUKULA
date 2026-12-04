@@ -10,7 +10,7 @@ export const site = {
   phoneHref: 'tel:+918106829861',
   whatsappNumber: '918106829861',
   email: 'bhatmadhusoodan9@gmail.com',
-  address: 'Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
+  address: 'Agrahara, Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
   // Google Maps: the gurukula's place (plus code G2M8+WW5, near Madhukeshwara Temple)
   mapEmbed:
     'https://maps.google.com/maps?q=Uma+Madhukeshvara+Veda+Vidya+Gurukula,+G2M8%2BWW5,+near+Madhukeshwara+Temple,+Banavasi,+Karnataka+581318&z=16&output=embed',
@@ -29,6 +29,9 @@ export const site = {
 
 /** True when a value has been filled in (not a [placeholder]). */
 export const isSet = (value) => Boolean(value) && !String(value).trim().startsWith('[');
+
+// Contact number printed on the Vedic Study Centre notification poster
+export const noticeContact = { phone: '+91 72048 29861', phoneHref: 'tel:+917204829861', whatsappNumber: '917204829861' };
 
 export const whatsappLink = (text = '') =>
   `https://wa.me/${site.whatsappNumber}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
@@ -56,7 +59,7 @@ export const images = {
   logo: `${base}images/logo.jpg`,
   temple: `${base}images/temple.jpg`,
   deity: `${base}images/madhukeshwara-deity.jpg`,
-  notice: `${base}images/nityakarma-camp.jpg`,
+  notice: `${base}images/vedic-study-centre.jpg`,
   vidyarthis: `${base}images/vidyarthis-gurukula.jpg`,
   acharya: `${base}images/acharya.jpg`,
   group: `${base}images/gurukula-group.jpg`,

@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
-import { site, images, whatsappLink } from '../data/site.js';
+import { images, noticeContact } from '../data/site.js';
 import { useLang } from '../i18n/LanguageContext.jsx';
 import { PhoneIcon, WhatsAppIcon } from './Icons.jsx';
 
-const KEY = 'notice-nityakarma-camp-seen';
+const KEY = 'notice-vedic-study-centre-seen';
+const waLink = (text) => `https://wa.me/${noticeContact.whatsappNumber}?text=${encodeURIComponent(text)}`;
 
 function NoticeActions({ n }) {
   return (
     <div className="notice__actions">
-      <a className="btn btn--green" href={site.phoneHref}><PhoneIcon width="18" height="18" /> {n.call} {site.phone}</a>
-      <a className="btn btn--outline-green" href={whatsappLink(n.waMsg)} target="_blank" rel="noreferrer"><WhatsAppIcon width="18" height="18" /> {n.whatsapp}</a>
+      <a className="btn btn--green" href={noticeContact.phoneHref}><PhoneIcon width="18" height="18" /> {n.call} {noticeContact.phone}</a>
+      <a className="btn btn--outline-green" href={waLink(n.waMsg)} target="_blank" rel="noreferrer"><WhatsAppIcon width="18" height="18" /> {n.whatsapp}</a>
     </div>
   );
 }
@@ -25,7 +26,7 @@ export function NoticeSection() {
         <h2 className="h2" id="notice-title">{n.title}</h2>
         <p className="body-lg notice__text">{n.text}</p>
         <a href={images.notice} target="_blank" rel="noreferrer" className="notice__image">
-          <img src={images.notice} alt={n.imageAlt} width="1536" height="1024" loading="lazy" />
+          <img src={images.notice} alt={n.imageAlt} width="1535" height="1024" loading="lazy" />
         </a>
         <p className="notice__fees">{n.fees}</p>
         <NoticeActions n={n} />
@@ -67,7 +68,7 @@ export function NoticePopup() {
     <div className="notice-modal" role="dialog" aria-modal="true" aria-label={n.title} onClick={close}>
       <div className="notice-modal__box" onClick={(e) => e.stopPropagation()}>
         <button type="button" className="notice-modal__close" onClick={close} aria-label={n.close}>×</button>
-        <img src={images.notice} alt={n.imageAlt} width="1536" height="1024" />
+        <img src={images.notice} alt={n.imageAlt} width="1535" height="1024" />
         <div className="notice-modal__body">
           <p className="notice__fees">{n.fees}</p>
           <NoticeActions n={n} />

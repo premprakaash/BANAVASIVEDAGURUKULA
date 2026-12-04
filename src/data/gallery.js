@@ -51,7 +51,7 @@ export const galleryItems = [
     width: 1600,
     height: 1200,
     category: 'classes',
-    caption: { en: 'Vidyarthis with the Acharya in the study hall', kn: 'ಅಧ್ಯಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಆಚಾರ್ಯರೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು' },
+    caption: { en: 'Vedic chanting during the Aradhana of MahaPeriyava', kn: 'ಮಹಾಪೆರಿಯವರ ಆರಾಧನೆಯಲ್ಲಿ ವೇದ ಪಠಣ' },
   },
   {
     id: 'independence-day',
@@ -80,7 +80,7 @@ export const galleryItems = [
     width: 1600,
     height: 1200,
     category: 'campus',
-    caption: { en: 'The gurukula family in the study hall', kn: 'ಅಧ್ಯಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಗುರುಕುಲ ಪರಿವಾರ' },
+    caption: { en: 'Vedic chanting during the Aradhana of HH Shri Narasimhananda Saraswati Swamiji, Kalse', kn: 'ಕಲ್ಸೆಯ ಶ್ರೀ ನರಸಿಂಹಾನಂದ ಸರಸ್ವತೀ ಸ್ವಾಮೀಜಿಯವರ ಆರಾಧನೆಯಲ್ಲಿ ವೇದ ಪಠಣ' },
   },
   {
     id: 'utsava-procession',
@@ -98,7 +98,7 @@ export const galleryItems = [
     width: 1280,
     height: 590,
     category: 'events',
-    caption: { en: 'Vidyarthis and Acharyas with the temple chariot', kn: 'ದೇವಾಲಯದ ರಥದೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಆಚಾರ್ಯರು' },
+    caption: { en: 'Vidyarthis and Acharyas on the occasion of the arrival of the new temple chariot', kn: 'ದೇವಾಲಯದ ಹೊಸ ರಥದ ಆಗಮನದ ಸಂದರ್ಭದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಆಚಾರ್ಯರು' },
   },
   {
     id: 'homa-gurukula',
@@ -145,7 +145,7 @@ export const galleryItems = [
     height: 850,
     duration: 8,
     category: 'classes',
-    caption: { en: 'Homa on the gurukula verandah', kn: 'ಗುರುಕುಲದ ಜಗಲಿಯಲ್ಲಿ ಹೋಮ' },
+    caption: { en: 'Gayatri Homa', kn: 'ಗಾಯತ್ರಿ ಹೋಮ' },
   },
   {
     id: 'agnikarya',
@@ -154,7 +154,7 @@ export const galleryItems = [
     width: 1280,
     height: 890,
     category: 'classes',
-    caption: { en: 'Agnikarya with the Acharya', kn: 'ಆಚಾರ್ಯರೊಂದಿಗೆ ಅಗ್ನಿಕಾರ್ಯ' },
+    caption: { en: 'Rudra Homa', kn: 'ರುದ್ರ ಹೋಮ' },
   },
   {
     id: 'national-festival',
@@ -174,7 +174,7 @@ export const galleryItems = [
     height: 850,
     duration: 89,
     category: 'temple',
-    caption: { en: 'Vedic chanting inside the Madhukeshwara Temple', kn: 'ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ ವೇದ ಪಠಣ' },
+    caption: { en: 'Rudra and Chamaka chanting inside the Madhukeshvara Temple during Pradosha Puja', kn: 'ಪ್ರದೋಷ ಪೂಜೆಯ ಸಮಯದಲ್ಲಿ ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ ರುದ್ರ ಮತ್ತು ಚಮಕ ಪಠಣ' },
   },
   {
     id: 'vidyarthis-acharyas',
@@ -316,7 +316,7 @@ export const galleryItems = [
     height: 850,
     duration: 18,
     category: 'classes',
-    caption: { en: 'Daily rituals in the hall', kn: 'ಸಭಾಂಗಣದಲ್ಲಿ ದೈನಂದಿನ ಅನುಷ್ಠಾನ' },
+    caption: { en: 'Special puja rituals at the gurukula', kn: 'ಗುರುಕುಲದಲ್ಲಿ ವಿಶೇಷ ಪೂಜಾ ಅನುಷ್ಠಾನ' },
   },
   {
     id: 'yoga-asana',
