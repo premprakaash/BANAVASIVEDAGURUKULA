@@ -145,7 +145,7 @@ export const galleryItems = [
     height: 850,
     duration: 8,
     category: 'classes',
-    caption: { en: 'Homa on the gurukula verandah', kn: 'ಗುರುಕುಲದ ಜಗಲಿಯಲ್ಲಿ ಹೋಮ' },
+    caption: { en: 'Gayatri Homa', kn: 'ಗಾಯತ್ರಿ ಹೋಮ' },
   },
   {
     id: 'agnikarya',
