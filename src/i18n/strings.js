@@ -34,14 +34,14 @@ const en = {
 
   notice: {
     eyebrow: 'NOTIFICATION',
-    title: 'Nityakarma and Vedic Studies training camps',
-    text: 'Shri Madhukeshwara Nityakarma and Vedic Studies Centre, Banavasi offers 7-day, 15-day and 30-day training camps in Sandhyavandanam, Agnikarya, Vedic chanting and more.',
-    fees: 'A fee structure applies for this programme. Please contact us for further details.',
+    title: 'Shri Madhukeshwara Vedic Study Centre courses',
+    text: 'Shri Madhukeshwara Vedic Study Centre, Banavasi offers 7-day, 15-day and 30-day courses: Sandhyavandanam, Vishnu Sahasranama, Shlokas and Prayers; Purusha Sukta, Nitya Puja and Nitya Tarpana; Durga Sukta, Narayana Sukta and Rudra Patha.',
+    fees: 'Vedic education is free. Only for those eligible as per Shastric guidelines. Please contact us for course details.',
     call: 'Call us',
     whatsapp: 'WhatsApp',
-    waMsg: 'Namaste! I would like to know the fee structure and details of the Nityakarma and Vedic Studies training camp.',
+    waMsg: 'Namaste! I would like to know the details of the courses at Shri Madhukeshwara Vedic Study Centre, Banavasi.',
     close: 'Close',
-    imageAlt: 'Shri Madhukeshwara Nityakarma and Vedic Studies Centre, Banavasi: 7, 15 and 30-day training camps',
+    imageAlt: 'Shri Madhukeshwara Vedic Study Centre, Banavasi: 7, 15 and 30-day courses, Vedic education free',
   },
   home: {
     heroTitle: 'Preserving the Vedas, following the Vedic culture',
@@ -345,14 +345,14 @@ const kn = {
 
   notice: {
     eyebrow: 'ಪ್ರಕಟಣೆ',
-    title: 'ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ತರಬೇತಿ ಶಿಬಿರಗಳು',
-    text: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದಲ್ಲಿ ಸಂಧ್ಯಾವಂದನೆ, ಅಗ್ನಿಕಾರ್ಯ, ವೇದ ಪಠಣ ಮೊದಲಾದವುಗಳ 7 ದಿನ, 15 ದಿನ ಮತ್ತು 30 ದಿನಗಳ ತರಬೇತಿ ಶಿಬಿರಗಳು.',
-    fees: 'ಈ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಶುಲ್ಕ ಇರುತ್ತದೆ. ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗಾಗಿ ದಯವಿಟ್ಟು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.',
+    title: 'ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದ ಕೋರ್ಸ್‌ಗಳು',
+    text: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದಲ್ಲಿ 7 ದಿನ, 15 ದಿನ ಮತ್ತು 30 ದಿನಗಳ ಕೋರ್ಸ್‌ಗಳು: ಸಂಧ್ಯಾವಂದನೆ, ವಿಷ್ಣು ಸಹಸ್ರನಾಮ, ಶ್ಲೋಕಗಳು ಮತ್ತು ಪ್ರಾರ್ಥನೆಗಳು; ಪುರುಷ ಸೂಕ್ತ, ನಿತ್ಯ ಪೂಜೆ ಮತ್ತು ನಿತ್ಯ ತರ್ಪಣ; ದುರ್ಗಾ ಸೂಕ್ತ, ನಾರಾಯಣ ಸೂಕ್ತ ಮತ್ತು ರುದ್ರ ಪಾಠ.',
+    fees: 'ವೇದ ಶಿಕ್ಷಣ ಉಚಿತ. ಶಾಸ್ತ್ರೀಯ ನಿಯಮಾನುಸಾರ ಅರ್ಹರಿಗೆ ಮಾತ್ರ. ಕೋರ್ಸ್ ವಿವರಗಳಿಗಾಗಿ ದಯವಿಟ್ಟು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.',
     call: 'ಕರೆ ಮಾಡಿ',
     whatsapp: 'ವಾಟ್ಸ್ಆ್ಯಪ್',
-    waMsg: 'ನಮಸ್ಕಾರ! ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ತರಬೇತಿ ಶಿಬಿರದ ಶುಲ್ಕ ಮತ್ತು ವಿವರಗಳನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ.',
+    waMsg: 'ನಮಸ್ಕಾರ! ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದ ಕೋರ್ಸ್‌ಗಳ ವಿವರಗಳನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ.',
     close: 'ಮುಚ್ಚಿ',
-    imageAlt: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರ: 7, 15 ಮತ್ತು 30 ದಿನಗಳ ತರಬೇತಿ ಶಿಬಿರಗಳು',
+    imageAlt: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರ: 7, 15 ಮತ್ತು 30 ದಿನಗಳ ಕೋರ್ಸ್‌ಗಳು, ವೇದ ಶಿಕ್ಷಣ ಉಚಿತ',
   },
   home: {
     heroTitle: 'ವೇದಗಳ ಸಂರಕ್ಷಣೆ, ವೈದಿಕ ಸಂಸ್ಕೃತಿಯ ಅನುಸರಣೆ',
