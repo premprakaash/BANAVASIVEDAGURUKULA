@@ -9,8 +9,8 @@ const en = {
     place: 'BANAVASI',
     fullName: 'Shri Uma Madhukeshvara Veda Vidya Gurukula',
     footerName: 'Veda Gurukula Banavasi',
-    location: 'Banavasi, Sirsi – 581318',
-    address: 'Near Madhukeshwara Temple, Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
+    location: 'Agrahara, Banavasi, Sirsi – 581318',
+    address: 'Agrahara, Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
     directions: 'Get directions',
     mapTitle: 'Map showing the location of the gurukula in Banavasi',
     mottoMeaning: 'The Veda is the root of all dharma.',
@@ -259,7 +259,7 @@ const en = {
     follow: 'FOLLOW US',
     mapEyebrow: 'LOCATION',
     mapHeading: 'Find us in Banavasi',
-    mapText: 'The gurukula is near the Shri Madhukeshwara Temple in Banavasi, Sirsi Taluk.',
+    mapText: 'The gurukula is in Agrahara, Banavasi, Sirsi Taluk.',
   },
 
   gallery: {
@@ -320,8 +320,8 @@ const kn = {
     place: 'ಬನವಾಸಿ',
     fullName: 'ಶ್ರೀ ಉಮಾ ಮಧುಕೇಶ್ವರ ವೇದ ವಿದ್ಯಾ ಗುರುಕುಲ',
     footerName: 'ವೇದ ಗುರುಕುಲ ಬನವಾಸಿ',
-    location: 'ಬನವಾಸಿ, ಶಿರಸಿ – 581318',
-    address: 'ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದ ಹತ್ತಿರ, ಬನವಾಸಿ, ಶಿರಸಿ ತಾಲೂಕು, ಉತ್ತರ ಕನ್ನಡ, ಕರ್ನಾಟಕ – 581318',
+    location: 'ಅಗ್ರಹಾರ, ಬನವಾಸಿ, ಶಿರಸಿ – 581318',
+    address: 'ಅಗ್ರಹಾರ, ಬನವಾಸಿ, ಶಿರಸಿ ತಾಲೂಕು, ಉತ್ತರ ಕನ್ನಡ, ಕರ್ನಾಟಕ – 581318',
     directions: 'ದಾರಿ ತೋರಿಸಿ',
     mapTitle: 'ಬನವಾಸಿಯಲ್ಲಿ ಗುರುಕುಲದ ಸ್ಥಳವನ್ನು ತೋರಿಸುವ ನಕ್ಷೆ',
     mottoMeaning: 'ವೇದವೇ ಎಲ್ಲಾ ಧರ್ಮಗಳ ಮೂಲ.',
@@ -561,7 +561,7 @@ const kn = {
     follow: 'ನಮ್ಮನ್ನು ಅನುಸರಿಸಿ',
     mapEyebrow: 'ಸ್ಥಳ',
     mapHeading: 'ಬನವಾಸಿಯಲ್ಲಿ ನಮ್ಮನ್ನು ತಲುಪಿ',
-    mapText: 'ಗುರುಕುಲವು ಶಿರಸಿ ತಾಲೂಕಿನ ಬನವಾಸಿಯಲ್ಲಿ, ಶ್ರೀ ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದ ಹತ್ತಿರದಲ್ಲಿದೆ.',
+    mapText: 'ಗುರುಕುಲವು ಶಿರಸಿ ತಾಲೂಕಿನ ಬನವಾಸಿಯ ಅಗ್ರಹಾರದಲ್ಲಿದೆ.',
   },
 
   gallery: {

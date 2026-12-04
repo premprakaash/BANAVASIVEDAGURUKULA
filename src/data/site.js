@@ -10,7 +10,7 @@ export const site = {
   phoneHref: 'tel:+918106829861',
   whatsappNumber: '918106829861',
   email: 'bhatmadhusoodan9@gmail.com',
-  address: 'Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
+  address: 'Agrahara, Banavasi, Sirsi Taluk, Uttara Kannada, Karnataka – 581318',
   // Google Maps: the gurukula's place (plus code G2M8+WW5, near Madhukeshwara Temple)
   mapEmbed:
     'https://maps.google.com/maps?q=Uma+Madhukeshvara+Veda+Vidya+Gurukula,+G2M8%2BWW5,+near+Madhukeshwara+Temple,+Banavasi,+Karnataka+581318&z=16&output=embed',
