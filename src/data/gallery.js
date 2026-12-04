@@ -154,7 +154,7 @@ export const galleryItems = [
     width: 1280,
     height: 890,
     category: 'classes',
-    caption: { en: 'Agnikarya with the Acharya', kn: 'ಆಚಾರ್ಯರೊಂದಿಗೆ ಅಗ್ನಿಕಾರ್ಯ' },
+    caption: { en: 'Rudra Homa', kn: 'ರುದ್ರ ಹೋಮ' },
   },
   {
     id: 'national-festival',
