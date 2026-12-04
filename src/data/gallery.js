@@ -316,7 +316,7 @@ export const galleryItems = [
     height: 850,
     duration: 18,
     category: 'classes',
-    caption: { en: 'Daily rituals in the hall', kn: 'ಸಭಾಂಗಣದಲ್ಲಿ ದೈನಂದಿನ ಅನುಷ್ಠಾನ' },
+    caption: { en: 'Special puja rituals at the gurukula', kn: 'ಗುರುಕುಲದಲ್ಲಿ ವಿಶೇಷ ಪೂಜಾ ಅನುಷ್ಠಾನ' },
   },
   {
     id: 'yoga-asana',
