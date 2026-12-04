@@ -44,7 +44,7 @@ const en = {
     imageAlt: 'Shri Madhukeshwara Nityakarma and Vedic Studies Centre, Banavasi: 7, 15 and 30-day training camps',
   },
   home: {
-    heroTitle: 'Preserving the Vedas, one student at a time',
+    heroTitle: 'Preserving the Vedas, following the Vedic culture',
     heroText:
       'A residential Veda gurukula in Banavasi — the ancient capital of the Kadambas — where vidyarthis live and learn with their Acharyas in the guru–shishya parampara.',
     heroAdmission: 'Admission {year} open',
@@ -57,8 +57,8 @@ const en = {
     stats: {
       founded: 'Year founded',
       students: 'Resident vidyarthis',
-      shakhaValue: 'Taittiriya',
-      shakha: 'Krishna Yajurveda shakha',
+      shakhaValue: 'Krishna Yajurveda',
+      shakha: 'Taittiriya Shakha',
       ageValue: '{age} yrs',
       age: 'Admission age (boys)',
       year: 'Academic year',
@@ -137,7 +137,7 @@ const en = {
       'Acharya Madhusoodan D. Bhat began his study of the Krishna Yajurveda at Matturu, the Sanskrit village near Shivamogga, and continued his higher Vedic studies in Tirupati, earning an M.Phil in Yajurveda Bhashya with a gold medal. Before starting the gurukula in Banavasi in 2020, he taught Krishna Yajurveda for four years at Shri Kalyana Venkateshvara Veda Pathashala, Tummalagunta, Tirupati.',
     acharyaPhotoAlt: 'Acharya Madhusoodan D. Bhat',
     acharyaStats: [
-      { value: 'Taittiriya', label: 'Krishna Yajurveda shakha' },
+      { value: 'Krishna Yajurveda', label: 'Taittiriya Shakha' },
       { value: 'M.Phil', label: 'Yajurveda Bhashya · Gold medallist' },
       { value: '11 yrs', label: 'Total teaching experience' },
     ],
@@ -356,7 +356,7 @@ const kn = {
     imageAlt: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ನಿತ್ಯಕರ್ಮ ಮತ್ತು ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರ: 7, 15 ಮತ್ತು 30 ದಿನಗಳ ತರಬೇತಿ ಶಿಬಿರಗಳು',
   },
   home: {
-    heroTitle: 'ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿಯ ಮೂಲಕ ವೇದಗಳ ಸಂರಕ್ಷಣೆ',
+    heroTitle: 'ವೇದಗಳ ಸಂರಕ್ಷಣೆ, ವೈದಿಕ ಸಂಸ್ಕೃತಿಯ ಅನುಸರಣೆ',
     heroText:
       'ಕದಂಬರ ಪ್ರಾಚೀನ ರಾಜಧಾನಿ ಬನವಾಸಿಯಲ್ಲಿರುವ ವಸತಿ ವೇದ ಗುರುಕುಲ — ಇಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಗುರು–ಶಿಷ್ಯ ಪರಂಪರೆಯಲ್ಲಿ ಆಚಾರ್ಯರೊಂದಿಗೆ ವಾಸಿಸುತ್ತಾ ಕಲಿಯುತ್ತಾರೆ.',
     heroAdmission: 'ಪ್ರವೇಶ {year} ಆರಂಭ',
@@ -369,8 +369,8 @@ const kn = {
     stats: {
       founded: 'ಸ್ಥಾಪನಾ ವರ್ಷ',
       students: 'ವಸತಿ ವಿದ್ಯಾರ್ಥಿಗಳು',
-      shakhaValue: 'ತೈತ್ತಿರೀಯ',
-      shakha: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದ ಶಾಖೆ',
+      shakhaValue: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದ',
+      shakha: 'ತೈತ್ತಿರೀಯ ಶಾಖೆ',
       ageValue: '{age} ವರ್ಷ',
       age: 'ಪ್ರವೇಶ ವಯಸ್ಸು (ಬಾಲಕರು)',
       year: 'ಶೈಕ್ಷಣಿಕ ವರ್ಷ',
@@ -449,7 +449,7 @@ const kn = {
       'ಆಚಾರ್ಯ ಮಧುಸೂದನ ಡಿ. ಭಟ್ ಅವರು ಶಿವಮೊಗ್ಗ ಸಮೀಪದ ಸಂಸ್ಕೃತ ಗ್ರಾಮ ಮತ್ತೂರಿನಲ್ಲಿ ಕೃಷ್ಣ ಯಜುರ್ವೇದದ ಅಧ್ಯಯನ ಆರಂಭಿಸಿ, ತಿರುಪತಿಯಲ್ಲಿ ಉನ್ನತ ವೈದಿಕ ಅಧ್ಯಯನ ಮುಂದುವರಿಸಿದರು; ಯಜುರ್ವೇದ ಭಾಷ್ಯದಲ್ಲಿ ಚಿನ್ನದ ಪದಕದೊಂದಿಗೆ ಎಂ.ಫಿಲ್ ಪಡೆದಿದ್ದಾರೆ. 2020ರಲ್ಲಿ ಬನವಾಸಿಯಲ್ಲಿ ಗುರುಕುಲವನ್ನು ಆರಂಭಿಸುವ ಮೊದಲು, ತಿರುಪತಿಯ ತುಮ್ಮಲಗುಂಟದ ಶ್ರೀ ಕಲ್ಯಾಣ ವೆಂಕಟೇಶ್ವರ ವೇದ ಪಾಠಶಾಲೆಯಲ್ಲಿ ನಾಲ್ಕು ವರ್ಷ ಕೃಷ್ಣ ಯಜುರ್ವೇದವನ್ನು ಬೋಧಿಸಿದರು.',
     acharyaPhotoAlt: 'ಆಚಾರ್ಯ ಮಧುಸೂದನ ಡಿ. ಭಟ್',
     acharyaStats: [
-      { value: 'ತೈತ್ತಿರೀಯ', label: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದ ಶಾಖೆ' },
+      { value: 'ಕೃಷ್ಣ ಯಜುರ್ವೇದ', label: 'ತೈತ್ತಿರೀಯ ಶಾಖೆ' },
       { value: 'ಎಂ.ಫಿಲ್', label: 'ಯಜುರ್ವೇದ ಭಾಷ್ಯ · ಚಿನ್ನದ ಪದಕ' },
       { value: '11 ವರ್ಷ', label: 'ಒಟ್ಟು ಬೋಧನಾ ಅನುಭವ' },
     ],
