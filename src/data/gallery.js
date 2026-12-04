@@ -80,7 +80,7 @@ export const galleryItems = [
     width: 1600,
     height: 1200,
     category: 'campus',
-    caption: { en: 'The gurukula family in the study hall', kn: 'ಅಧ್ಯಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಗುರುಕುಲ ಪರಿವಾರ' },
+    caption: { en: 'Vedic chanting during the Aradhana of HH Shri Narasimhananda Saraswati Swamiji, Kalse', kn: 'ಕಲ್ಸೆಯ ಶ್ರೀ ನರಸಿಂಹಾನಂದ ಸರಸ್ವತೀ ಸ್ವಾಮೀಜಿಯವರ ಆರಾಧನೆಯಲ್ಲಿ ವೇದ ಪಠಣ' },
   },
   {
     id: 'utsava-procession',
