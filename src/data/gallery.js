@@ -174,7 +174,7 @@ export const galleryItems = [
     height: 850,
     duration: 89,
     category: 'temple',
-    caption: { en: 'Vedic chanting inside the Madhukeshwara Temple', kn: 'ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ ವೇದ ಪಠಣ' },
+    caption: { en: 'Rudra and Chamaka chanting inside the Madhukeshvara Temple during Pradosha Puja', kn: 'ಪ್ರದೋಷ ಪೂಜೆಯ ಸಮಯದಲ್ಲಿ ಮಧುಕೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ ರುದ್ರ ಮತ್ತು ಚಮಕ ಪಠಣ' },
   },
   {
     id: 'vidyarthis-acharyas',
