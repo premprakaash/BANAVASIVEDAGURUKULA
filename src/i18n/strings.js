@@ -50,7 +50,7 @@ const en = {
     heroAdmission: 'Admission {year} open',
     heroStory: 'Our story',
     recogEyebrow: 'RECOGNITION',
-    recogText: 'A recognised gurukula functioning under the guidance of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, Ujjain (Maharshi Sandipani National Board for Vedic and Sanskrit Education).',
+    recogText: 'A recognised gurukula functioning under the guidance of the Maharshi Sandipani Rashtriya Veda Vidya Pratishthan, Ujjain (Maharshi Sandipani Rashtriya Veda Sanskrit Shiksha Board).',
     recogBodies: [
       { name: 'Maharshi Sandipani Rashtriya Veda Vidya Pratishthan', place: 'Ujjain' },
     ],
@@ -362,7 +362,7 @@ const kn = {
     heroAdmission: 'ಪ್ರವೇಶ {year} ಆರಂಭ',
     heroStory: 'ನಮ್ಮ ಕಥೆ',
     recogEyebrow: 'ಮಾನ್ಯತೆ',
-    recogText: 'ಉಜ್ಜಯಿನಿಯ ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ (ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ಮತ್ತು ಸಂಸ್ಕೃತ ಶಿಕ್ಷಣ ಮಂಡಳಿ)ದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ಮಾನ್ಯತೆ ಪಡೆದ ಗುರುಕುಲ.',
+    recogText: 'ಉಜ್ಜಯಿನಿಯ ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ (ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ಸಂಸ್ಕೃತ ಶಿಕ್ಷಾ ಬೋರ್ಡ್)ದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ಮಾನ್ಯತೆ ಪಡೆದ ಗುರುಕುಲ.',
     recogBodies: [
       { name: 'ಮಹರ್ಷಿ ಸಾಂದೀಪನಿ ರಾಷ್ಟ್ರೀಯ ವೇದ ವಿದ್ಯಾ ಪ್ರತಿಷ್ಠಾನ', place: 'ಉಜ್ಜಯಿನಿ' },
     ],
