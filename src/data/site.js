@@ -21,7 +21,7 @@ export const site = {
   veda: 'Krishna Yajurveda',
   shakha: 'Taittiriya Shakha',
   students: '[XX]',
-  admissionYear: '2026 – 2027',
+  admissionYear: '2027 – 2028',
   ageRange: '9–14',
   youtube: 'https://www.youtube.com/@umamadhusoodan',
   instagram: 'https://www.instagram.com/banavasigurukula',
