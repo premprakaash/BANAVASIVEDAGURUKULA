@@ -41,6 +41,7 @@ const en = {
     whatsapp: 'WhatsApp',
     waMsg: 'Namaste! I would like to know the details of the courses at Shri Madhukeshwara Vedic Study Centre, Banavasi.',
     close: 'Close',
+    view: 'Tap to view',
     imageAlt: 'Shri Madhukeshwara Vedic Study Centre, Banavasi: 7, 15 and 30-day courses, Vedic education free',
   },
   home: {
@@ -352,6 +353,7 @@ const kn = {
     whatsapp: 'ವಾಟ್ಸ್ಆ್ಯಪ್',
     waMsg: 'ನಮಸ್ಕಾರ! ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರದ ಕೋರ್ಸ್‌ಗಳ ವಿವರಗಳನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ.',
     close: 'ಮುಚ್ಚಿ',
+    view: 'ನೋಡಲು ಒತ್ತಿ',
     imageAlt: 'ಬನವಾಸಿಯ ಶ್ರೀ ಮಧುಕೇಶ್ವರ ವೇದ ಅಧ್ಯಯನ ಕೇಂದ್ರ: 7, 15 ಮತ್ತು 30 ದಿನಗಳ ಕೋರ್ಸ್‌ಗಳು, ವೇದ ಶಿಕ್ಷಣ ಉಚಿತ',
   },
   home: {

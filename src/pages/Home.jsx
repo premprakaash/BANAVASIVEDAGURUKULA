@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import SectionTitle from '../components/SectionTitle.jsx';
-import { NoticePopup, NoticeSection } from '../components/Notice.jsx';
+import { NoticeSection } from '../components/Notice.jsx';
 import { site, images, isSet } from '../data/site.js';
 import { useLang, fill } from '../i18n/LanguageContext.jsx';
 
@@ -90,7 +90,6 @@ export default function Home() {
 
       {/* Notification: training camps */}
       <NoticeSection />
-      <NoticePopup />
 
       {/* Welcome */}
       <section className="section">

@@ -35,45 +35,63 @@ export function NoticeSection() {
   );
 }
 
-// Popup shown once per browser session when the Home page opens.
-export function NoticePopup() {
+// Small notification card fixed at the bottom of every page. Tapping it opens the
+// full poster (maximised); its × hides the card for the rest of the browser session.
+export function NoticeFloating() {
   const { t } = useLang();
   const n = t.notice;
+  const [hidden, setHidden] = useState(() => {
+    try { return sessionStorage.getItem(KEY) === '1'; } catch { return false; }
+  });
   const [open, setOpen] = useState(false);
 
-  useEffect(() => {
-    let seen = false;
-    try { seen = sessionStorage.getItem(KEY) === '1'; } catch { /* storage unavailable */ }
-    if (seen) return undefined;
-    const timer = setTimeout(() => setOpen(true), 700);
-    return () => clearTimeout(timer);
-  }, []);
-
-  const close = () => {
-    setOpen(false);
+  const hide = () => {
+    setHidden(true);
     try { sessionStorage.setItem(KEY, '1'); } catch { /* storage unavailable */ }
   };
 
+  // Leave room at the bottom of the page so the card never covers the footer.
+  useEffect(() => {
+    document.body.classList.toggle('has-notice-mini', !hidden);
+    return () => document.body.classList.remove('has-notice-mini');
+  }, [hidden]);
+
   useEffect(() => {
     if (!open) return undefined;
-    const onKey = (e) => { if (e.key === 'Escape') close(); };
+    const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
     document.addEventListener('keydown', onKey);
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = prev; };
   }, [open]);
 
-  if (!open) return null;
-  return (
-    <div className="notice-modal" role="dialog" aria-modal="true" aria-label={n.title} onClick={close}>
-      <div className="notice-modal__box" onClick={(e) => e.stopPropagation()}>
-        <button type="button" className="notice-modal__close" onClick={close} aria-label={n.close}>×</button>
-        <img src={images.notice} alt={n.imageAlt} width="1535" height="1024" />
-        <div className="notice-modal__body">
-          <p className="notice__fees">{n.fees}</p>
-          <NoticeActions n={n} />
+  if (open) {
+    return (
+      <div className="notice-modal" role="dialog" aria-modal="true" aria-label={n.title} onClick={() => setOpen(false)}>
+        <div className="notice-modal__box" onClick={(e) => e.stopPropagation()}>
+          <button type="button" className="notice-modal__close" onClick={() => setOpen(false)} aria-label={n.close}>×</button>
+          <img src={images.notice} alt={n.imageAlt} width="1535" height="1024" />
+          <div className="notice-modal__body">
+            <p className="notice__fees">{n.fees}</p>
+            <NoticeActions n={n} />
+          </div>
         </div>
       </div>
+    );
+  }
+
+  if (hidden) return null;
+  return (
+    <div className="notice-mini" role="region" aria-label={n.eyebrow}>
+      <button type="button" className="notice-mini__open" onClick={() => setOpen(true)}>
+        <img src={images.notice} alt="" width="96" height="64" />
+        <span className="notice-mini__text">
+          <span className="notice-mini__tag">{n.eyebrow}</span>
+          <span className="notice-mini__title">{n.title}</span>
+          <span className="notice-mini__cta">{n.view} →</span>
+        </span>
+      </button>
+      <button type="button" className="notice-mini__close" onClick={hide} aria-label={n.close}>×</button>
     </div>
   );
 }

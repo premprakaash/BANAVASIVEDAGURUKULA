@@ -7,6 +7,7 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Gallery from './pages/Gallery.jsx';
+import { NoticeFloating } from './components/Notice.jsx';
 
 // Scroll to the top on page change, or to #section when the link has a hash.
 function ScrollManager() {
@@ -40,6 +41,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <NoticeFloating />
     </>
   );
 }
